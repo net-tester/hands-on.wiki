@@ -20,7 +20,7 @@ VirtualBox をインストールしていない場合は、ダウンロード・
 * [NetTester用のサンプルテストコード](https://github.com/net-tester/examples)
 * [2016年度 ネットワークテストシステムプロジェクト 報告書](https://github.com/net-tester/2016-nwtestsyspj-report)
 
-ハンズオンおよび上記の実証実験では、単体の NetTester を使ったネットワークのテストを行っていました。実際には NetTester に REST API を実装し、複数の NetTester を操作することも可能です。NetTester を複数の拠点に配置して、拠点間の通信試験をおこなう実証実験については、下記リンクを参照してください。
+また、NetTester に実装した REST API を使って、複数の NetTester を操作することも可能です。NetTester を複数の拠点に配置して、拠点間の通信試験をおこなう実証実験については、下記リンクを参照してください。
 
 * [net\-tester/multisite\-examples](https://github.com/net-tester/multisite-examples)
 * [NetTester API](https://github.com/net-tester/hands-on/wiki/NetTester-API)
