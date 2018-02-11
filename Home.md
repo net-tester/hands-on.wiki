@@ -15,12 +15,12 @@ VirtualBox をインストールしていない場合は、ダウンロード・
 
 # 参考資料
 
-このハンズオンは NetTester をつかった企業ネットワークのテストシナリオの実証実験をもとに、一部、構成や機能を簡略化したものとなっています。PoC では、架空の企業ネットワークを題材に、多数の要件のテストや、ハンズオンでは含められていない物理ネットワークの構成操作(リンクダウン試験)なども試しています。興味のある方は下記のリンクを参照してください。
+このハンズオンは NetTester をつかった企業ネットワークのテストシナリオの実証実験をもとに、一部、構成や機能を簡略化したものとなっています。実証実験では、架空の企業ネットワークを題材に、多数の要件のテストや、ハンズオンでは含められていない物理ネットワークの構成操作(リンクダウン試験)なども試しています。興味のある方は下記のリンクを参照してください。
 
 * [NetTester用のサンプルテストコード](https://github.com/net-tester/examples)
 * [2016年度 ネットワークテストシステムプロジェクト 報告書](https://github.com/net-tester/2016-nwtestsyspj-report)
 
-ハンズオンおよび上記の PoC では、単体の NetTester を使ったネットワークのテストを行っていました。実際には NetTester に REST API を実装し、複数の NetTester を操作することも可能です。NetTester を複数の拠点に配置して、拠点間の通信試験をおこなう実証実験については、下記リンクを参照してください。
+ハンズオンおよび上記の実証実験では、単体の NetTester を使ったネットワークのテストを行っていました。実際には NetTester に REST API を実装し、複数の NetTester を操作することも可能です。NetTester を複数の拠点に配置して、拠点間の通信試験をおこなう実証実験については、下記リンクを参照してください。
 
 * [net\-tester/multisite\-examples](https://github.com/net-tester/multisite-examples)
 * [NetTester API](https://github.com/net-tester/hands-on/wiki/NetTester-API)
